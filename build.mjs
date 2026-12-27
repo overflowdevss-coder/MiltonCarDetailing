@@ -1,7 +1,7 @@
 // Source stays readable; dist/ is what gets uploaded. node build.mjs
 import fs from 'fs'; import { build, transform } from 'esbuild';
 const out = 'dist'; fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out);
-const rd = f => fs.readFileSync(f, 'utf8');
+const rd = f => fs.readFileSync(f, 'utf8').replace(/\r\n/g, '\n');
 const css = (await transform(rd('scrollcraft.css') + rd('site.css'), { loader: 'css', minify: true })).code;
 const js = (await transform(rd('vendor/lenis.min.js') + ';\n' + rd('scrollcraft.js') + ';\n' + 'window.PRICES=' + JSON.stringify(JSON.parse(rd('pricing/model.json'))) + ';\n' + rd('quiz.js') + ';\n' + rd('site.js'), { minify: true })).code;
 const ver = (await import('crypto')).createHash('sha1').update(js).digest('hex').slice(0, 8);
