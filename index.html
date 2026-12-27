@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Milton Car Detailing | Paint, interior and wheel detailing in Milton</title>
+<meta name="description" content="Car detailing in Milton, Ontario. Hand wash, machine polishing, wax and ceramic coating, and interior vacuum, steam cleaning and disinfecting. Tell us what your car needs and book a detail.">
+<meta name="theme-color" content="#07090B">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2307090B'/><rect x='12' y='0' width='8' height='32' fill='%23C02B26'/></svg>">
+<link rel="preload" href="fonts/archivo-latin-500-w112.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/webp" fetchpriority="high" href="assets/car-clean-2000.webp" imagesrcset="assets/car-clean-1100.webp 1100w, assets/car-clean-2000.webp 2000w, assets/car-clean-2720.webp 2720w" imagesizes="(max-width: 760px) 176vw, (max-width: 1100px) and (orientation: portrait) 176vw, max(118vw, 210vh)">
+<link rel="stylesheet" href="scrollcraft.css">
+<link rel="stylesheet" href="site.css">
+<noscript><style>
+[data-sc-cue],[data-sc-in],[data-sc-stagger]>*{opacity:1!important;transform:none!important}
+.line,.paint__b{display:none}.close{height:auto}.dark{display:none}.wash li{color:inherit}
+</style></noscript>
+</head>
+<body>
+
+<!-- The 50/50 line: the strip of masking tape a detailer runs down a panel to finish one side at a time. -->
+<div class="line" id="line" aria-hidden="true" data-sc-verify-state="50"><span class="line__in"><i class="line__tape" id="tape"></i></span></div>
+<a class="cta cta--ride" id="ride" href="#work"><span>Get your price</span></a>
+
+<main id="top">
+
+  <!-- 1. RECOGNITION -->
+  <section class="hero" id="hero" data-sc-act="pin" data-sc-span="3.4">
+    <div data-sc-stage class="stage" id="heroStage">
+      <picture><source media="(max-width: 760px), (max-width: 1100px) and (orientation: portrait)" srcset="assets/studio-m.webp" width="1220" height="1530"><img class="hero__wall" id="wall" src="assets/studio.webp" srcset="assets/studio.webp 1600w, assets/studio-2720.webp 2720w" sizes="max(100vw, 178vh)" width="1600" height="900" alt="" fetchpriority="high"></picture>
+      <div class="hero__type" id="type">
+        <h1 class="sc-display">Milton Car<br> Detailing</h1>
+        <p class="hero__services">Hand wash and machine polish<br>Wax and ceramic coating<br>Wheels and full interior clean</p>
+      </div>
+      <div class="hero__car" id="camA">
+        <img src="assets/car-clean-2000.webp" srcset="assets/car-clean-1100.webp 1100w, assets/car-clean-2000.webp 2000w, assets/car-clean-2720.webp 2720w" sizes="(max-width: 760px) 176vw, (max-width: 1100px) and (orientation: portrait) 176vw, max(118vw, 210vh)" width="2000" height="1125" fetchpriority="high" alt="A black sedan with a strip of masking tape down the middle. One side is dull with dried road salt, the other is clean and polished.">
+      </div>
+      <div class="clip" id="heroClip" aria-hidden="true"><div class="clip" id="heroInner"><div class="hero__car" id="camB">
+        <img src="assets/car-dirty-2000.webp" srcset="assets/car-dirty-1100.webp 1100w, assets/car-dirty-2000.webp 2000w, assets/car-dirty-2720.webp 2720w" sizes="(max-width: 760px) 176vw, (max-width: 1100px) and (orientation: portrait) 176vw, max(118vw, 210vh)" width="2000" height="1125" alt="">
+      </div></div></div>
+      <div class="hero__floor" aria-hidden="true"></div>
+      <div class="dark" id="lights" aria-hidden="true"></div>
+      <p class="hero__sub hero__sub--r" data-sc-cue="0 0.4 0 0.08">Left of the tape: road salt and grime. Right: washed, clayed and polished.</p>
+    </div>
+  </section>
+
+
+  <!-- 3. AWE: the peak. The visitor holds the lamp. -->
+  <section class="paint over" id="paint" data-sc-act="pin" data-sc-span="3.6">
+    <div data-sc-stage class="stage" id="paintStage">
+      <div class="paint__fallback" aria-hidden="true"></div>
+      <canvas id="lamp" aria-hidden="true"></canvas>
+      <div class="paint__scrim" aria-hidden="true"></div>
+      <div class="paint__a" data-sc-cue="0.02 0.46 0.05 0.06">
+        <h2 class="sc-display sc-display--lg">We polish out swirl marks.</h2>
+        <p class="paint__hint">Swirl marks are fine scratches, mostly from washing, that make paint look dull in the sun. <span class="fine">Move the lamp to see them.</span><span class="coarse">Drag the lamp to see them.</span></p>
+      </div>
+      <div class="paint__b" data-sc-cue="0.62 0.96 0.08 0.04">
+        <p class="sc-display sc-display--lg">The same paint, polished.</p>
+        <p>Machine polishing takes these fine scratches out, so your car looks glossy and reflects clearly again. Wax only hides them for a while.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. METHOD. One panel, washed by the scroll. Numbered because the order is the point. -->
+  <section class="wash over" id="wash" data-sc-act="pin" data-sc-span="5.4">
+    <div data-sc-stage class="stage" id="washStage">
+      <canvas id="washCanvas" aria-hidden="true"></canvas>
+      <div class="wash__scrim" aria-hidden="true"></div>
+      <div class="wash__copy" data-sc-cue="0 1 0.04 0.04">
+        <h2 class="sc-display sc-display--md">How we wash your car without adding new scratches.</h2>
+        <ol class="steps" id="steps">
+          <li><b>Rinse</b><span>Water takes off loose salt and sand first, so it isn’t rubbed into the paint.</span></li>
+          <li><b>Wash</b><span>By hand, from the top down. Wheels get their own bucket.</span></li>
+          <li><b>Clay</b><span>A clay bar lifts off stuck-on tar and brake dust.</span></li>
+          <li><b>Dry</b><span>Mirrors, badges and door edges too, so nothing drips later.</span></li>
+          <li><b>Polish</b><span>Brings back the shine, once the paint is fully clean.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. INTIMACY -->
+  <section class="cabin over" id="cabin" data-sc-act="pin" data-sc-span="5.4">
+    <div data-sc-stage class="stage">
+      <picture class="cabin__pic" id="cabA">
+        <source media="(max-width: 760px), (max-width: 1100px) and (orientation: portrait)" srcset="assets/cabin-clean-m.webp" width="1500" height="1530">
+        <img class="fill" src="assets/cabin-clean-2000.webp" srcset="assets/cabin-clean-2000.webp 2000w, assets/cabin-clean-2720.webp 2720w" sizes="max(180vw, 320vh)" width="2000" height="1125" loading="lazy" decoding="async" alt="A sedan's front seats. Left of the tape the leather is worn and gritty, right of it the leather is clean and matte.">
+      </picture>
+      <div class="clip" id="cabinClip" aria-hidden="true"><div class="clip" id="cabinInner"><picture class="cabin__pic" id="cabB">
+        <source media="(max-width: 760px), (max-width: 1100px) and (orientation: portrait)" srcset="assets/cabin-dirty-m.webp" width="1500" height="1530">
+        <img class="fill" src="assets/cabin-dirty-2000.webp" srcset="assets/cabin-dirty-2000.webp 2000w, assets/cabin-dirty-2720.webp 2720w" sizes="max(180vw, 320vh)" width="2000" height="1125" loading="lazy" decoding="async" alt="">
+      </picture></div></div>
+      <canvas id="cabCanvas" aria-hidden="true"></canvas>
+      <div class="cabin__scrim" id="cabScrim" aria-hidden="true"></div>
+      <div class="dark" id="cabDark" aria-hidden="true"></div>
+      <div class="cabin__copy" data-sc-cue="0.02 1 0.05 0">
+        <h2 class="sc-display sc-display--md">How we deep clean your interior.</h2>
+        <ol class="steps" id="csteps">
+          <li><b>Vacuum</b><span>Seats, carpets and mats, and the gaps where crumbs and sand collect.</span></li>
+          <li><b>Wipe down</b><span>Dash, doors and console, cleaned with top-quality products.</span></li>
+          <li><b>Steam</b><span>Hot steam loosens stains, and the grime in seams and vents.</span></li>
+          <li><b>Disinfect</b><span>The parts you touch most: wheel, shifter, handles and switches.</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CONFIDENCE. Detailers tape the spots that need work. So does this list, and it carries into the form. -->
+  <section class="ledger quiz" id="work" data-sc-act="flow" style="--x:54%">
+    <div class="ledger__head">
+      <h2 class="sc-display sc-display--md">What will your detail cost?</h2>
+      <p>Answer a few quick questions to see your price. We don’t ask for your phone or email first.</p>
+    </div>
+    <div id="quiz">
+      <div class="quiz__bar" aria-hidden="true"><i></i></div>
+      <div class="quiz__view"><p class="quiz__main">The price quiz needs JavaScript. <a href="#book">Tell us about your car</a> and we’ll reply with a price.</p></div>
+    </div>
+  </section>
+
+  <!-- 6. RESOLVE: the tape comes off. -->
+  <section class="close" id="book" data-sc-act="flow">
+    <div class="close__stage">
+      <div class="close__pic clip" id="bookClip"><div class="clip" id="bookInner">
+        <img class="fill" src="assets/rear-2000.webp" srcset="assets/rear-1100.webp 1100w, assets/rear-2000.webp 2000w, assets/rear-2720.webp 2720w" sizes="max(100vw, 130vh)" width="2000" height="1125" loading="lazy" decoding="async" alt="The same black sedan from behind, tape off, finished, tail lamps lit.">
+      </div></div>
+      <div class="close__panel">
+        <h2 class="sc-display sc-display--md">Book a detail.</h2>
+        <p class="close__lead">Fill this in, then call or text us to pick a time. No need to wash the car first.</p>
+        <form id="form" method="post" novalidate>
+          <p class="picked" id="picked" hidden></p>
+          <div class="f"><label for="n">Name</label><input id="n" name="name" autocomplete="name" required></div>
+          <div class="f"><label for="c">Phone or email</label><input id="c" name="contact" required></div>
+          <div class="f"><label for="v">Year, make and model</label><input id="v" name="vehicle" required></div>
+          <button class="cta" type="submit"><span>Book a detail</span></button>
+          <div id="out" role="status" aria-live="polite"></div>
+        </form>
+        <p class="direct" id="direct" hidden></p>
+        <footer>Milton Car Detailing, Milton, Ontario. Studio images are illustrative.</footer>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+/* ---------------------------------------------------------------------------
+   OWNER: fill these in before launch. Empty values stay off the page.
+   With an email set, the form opens the visitor's mail app with the request
+   filled in. With only a phone set, it offers a call or a ready-written text.
+   With both empty, the form says plainly that it is not connected.
+   ------------------------------------------------------------------------- */
+window.CONFIG = {
+  phone: "647-551-6608",   // e.g. "905 555 0100"
+  email: ""    // e.g. "hello@yourdomain.ca"
+};
+</script>
+<script src="vendor/lenis.min.js" defer></script>
+<script src="scrollcraft.js" defer></script>
+<script src="quiz.js" defer></script>
+<script src="site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+lab/
+BRIEF.md
+.vercel/
+.env*
+*.log
+# Pricing research stays off the public repo; the site only needs pricing/model.json
+pricing/*
+!pricing/model.json
